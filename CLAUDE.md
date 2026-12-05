@@ -384,12 +384,14 @@ also nur geprüfte Änderungen pushen. GitHub Pages ist seit 16.10.2026 abgescha
   Vorschaubilder in `thumbs/` (400 px hoch). Link = großes Bild, img = Vorschau.
 - `initGalleries` (js/main.js) macht daraus die Großansicht (Pfeile, Esc, Wischen). Bildkommentar in
   der Großansicht: `data-caption="…"` am Link (oder `figcaption` der umgebenden `figure`).
-- `bilder-zeitreise.html`: zwei Zeitstrahl-Abschnitte „Die Anfänge“ (bis 1968) und
-  „Ab 2000“, je älteste zuerst, „Ohne Jahr“ am Ende, aus
+- `bilder-zeitreise.html`: drei Zeitstrahl-Abschnitte „Die Anfänge“ (bis 1968), „1970 bis 1999“
+  (`#1970-1999`, seit 05.12.2026: Jugendmannschaft 1979, Foto von Hans-Christian von Zahn per Mail an
+  verwaltung@) und „Ab 2000“, je älteste zuerst, „Ohne Jahr“ am Ende, aus
   `article.timeline-item` mit Jahr, Titel, Foto(s) und optional
-  `dl.archive-lineup`; Sprungleiste `.timeline-jump`. Bilder unter
+  `dl.archive-lineup`; Fotograf/Einsender als `<p class="gallery-album__meta">Foto: …</p>` unter dem Titel.
+  Sprungleiste `.timeline-jump`. Bilder unter
   `assets/images/bilder/zeitreise/JJJJ-mannschaft.jpg`. Großansicht über
-  gemeinsames `data-gallery` um beide Abschnitte.
+  gemeinsames `data-gallery` um alle Abschnitte.
 - `bilder-spielerlegenden.html`: Inhalt 1:1 von der alten Seite (Vereinsleben mit
   3 Bildern + 25 Passfotos nach Jahrgang, unter jedem Namen „Jg. JJJJ“), Bilder unter
   `assets/images/bilder/spielerlegenden/nachname-vorname-jahrgang.jpg`.
