@@ -25,5 +25,9 @@ var TERMINE = [
     datum: "2026-12-12",
     titel: "U12 Bundesliga Cup",
     info: "12. und 13. Dezember · Schenkenseehalle Schwäbisch Hall"
+  },
+  {
+    datum: "2027-01-16",
+    titel: "Stadtmeisterschaften Schwäbisch Hall"
   }
 ];
