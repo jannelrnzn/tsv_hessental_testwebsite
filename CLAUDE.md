@@ -31,8 +31,10 @@ also nur geprüfte Änderungen pushen. GitHub Pages ist seit 16.10.2026 abgescha
 
 ## Navigation
 
-- Handy-Menü (☰) schon bis 1280 px Breite (`@media (max-width: 1280px)` in css/style.css), damit die
-  Kopfzeile auch bei Browser-Zoom (Strg +) und Windows-Schrift einzeilig bleibt (Hinweis Dieter Erdmann).
+- Menü (seit 10.12.2026, Wunsch Janne: auf dem Laptop alle Punkte sichtbar): volle Menüzeile, solange sie in EINE
+  Zeile passt; sonst Handy-Menü (☰). `initNavFit` (js/main.js) misst das echte Layout (Fenster, Browser-Zoom,
+  Windows-Schrift – Hinweis Dieter Erdmann) und setzt `.nav-compact` am `<html>`; Regeln in css/style.css unter
+  `.nav-compact …`, ohne JS greift `@media (max-width: 760px)`. Früher feste Grenze 1280 px (zu grob).
   Menüpunkte haben eine feste Höhe (2.1rem), „TSV Hessental“ im Logo bricht nie um.
 - Fußzeile: Logo + „Tradition unterm Einkorn“ | Schnellzugriff (Mitglied werden, Mitteilungen, Vorstand,
   Werbepartner werden) | Kontakt (Adresse Im Wachholder, Kontaktformular, E-Mail, Anfahrt); unten nur

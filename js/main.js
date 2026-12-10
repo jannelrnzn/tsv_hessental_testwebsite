@@ -4,6 +4,7 @@
  */
 
 document.addEventListener("DOMContentLoaded", function () {
+  initNavFit();
   initMobileNav();
   initSubmenus();
   initContactForm();
@@ -46,6 +47,49 @@ function initMobileNav() {
       toggle.setAttribute("aria-expanded", "false");
     });
   });
+}
+
+/**
+ * Volle Menüzeile, solange alle Punkte in eine Zeile passen; sonst Handy-Menü (☰) über die Klasse
+ * .nav-compact am <html>. Geprüft wird die echte Breite (Fenster, Browser-Zoom, Windows-Schrift),
+ * nicht eine feste Pixelgrenze – Wunsch Janne (Laptop) und Hinweis Dieter Erdmann (Zoom) zugleich.
+ */
+function initNavFit() {
+  var root = document.documentElement;
+  var header = document.querySelector(".site-header .container");
+  var list = document.querySelector(".main-nav__list");
+  var nav = document.querySelector(".main-nav");
+  var toggle = document.querySelector(".nav-toggle");
+  if (!header || !list || !list.firstElementChild) {
+    return;
+  }
+
+  function pruefen() {
+    var warKompakt = root.classList.contains("nav-compact");
+    root.classList.remove("nav-compact");
+    var zeile = list.firstElementChild.getBoundingClientRect().height;
+    var passt = list.getBoundingClientRect().height < zeile * 1.5 && header.scrollWidth <= header.clientWidth;
+    root.classList.toggle("nav-compact", !passt);
+    if (warKompakt && passt && nav && toggle) {
+      nav.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+    }
+  }
+
+  var geplant = false;
+  window.addEventListener("resize", function () {
+    if (!geplant) {
+      geplant = true;
+      requestAnimationFrame(function () {
+        geplant = false;
+        pruefen();
+      });
+    }
+  });
+  pruefen();
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(pruefen);
+  }
 }
 
 /**
