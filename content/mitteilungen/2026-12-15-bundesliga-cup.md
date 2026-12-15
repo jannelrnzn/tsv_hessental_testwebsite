@@ -1,5 +1,5 @@
 ---
-titel: '1. Bundesliga Cup beim TSV Hessental – ein voller Erfolg!'
+titel: '1. U12-Bundesliga-Cup beim TSV Hessental – ein voller Erfolg!'
 datum: 2026-12-15
 kategorie: mitteilung
 stichwort: bundesliga-cup
