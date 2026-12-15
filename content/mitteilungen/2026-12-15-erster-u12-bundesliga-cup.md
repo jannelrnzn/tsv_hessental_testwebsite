@@ -4,13 +4,19 @@ datum: 2026-12-15
 kategorie: mitteilung
 stichwort: erster-u12-bundesliga-cup
 bilder:
-  - datei: /assets/images/mitteilungen/2026-10-02-gasteltern-u12-bundesliga-cup.jpg
-    beschreibung: U12 Bundesliga Cup am 12./13. Dezember 2026 in der Schenkenseehalle Schwäbisch Hall
+  - datei: /assets/images/bilder/fussball/u12-bundesliga-cup-2026/49.jpg
+    beschreibung: 'Siegerehrung beim 1. U12-Bundesliga-Cup (Foto: resis. galerie)'
+  - datei: /assets/images/bilder/fussball/u12-bundesliga-cup-2026/33.jpg
+    beschreibung: 'Einschwören vor dem Spiel (Foto: resis. galerie)'
+  - datei: /assets/images/bilder/fussball/u12-bundesliga-cup-2026/20.jpg
+    beschreibung: 'Torjubel (Foto: resis. galerie)'
+  - datei: /assets/images/bilder/fussball/u12-bundesliga-cup-2026/36.jpg
+    beschreibung: 'Spannung auf der Bank (Foto: resis. galerie)'
 ---
 
 Was für ein Wochenende! Der 1. Bundesliga Cup, ausgetragen vom TSV Hessental und präsentiert von unserem Hauptsponsor Goldener Adler, war ein voller Erfolg und wird uns allen noch lange in bester Erinnerung bleiben.
 
-📸 **[Zur Fotogalerie vom Turnier](https://www.picdrop.com/resis.galerie/BDNDaVR9oE)**
+📸 **[Zur Fotogalerie vom Turnier](bilder-fussball.html#u12-bundesliga-cup-2026)** (Fotos: resis. galerie)
 
 Ein besonderer Dank gilt Herrn Eller von Aktion Fußball, der die teilnehmenden Mannschaften zu diesem besonderen Turnier eingeladen hat. Wir bedanken uns herzlich dafür, dass wir als austragender Verein Gastgeber dieses außergewöhnlichen Fußballwochenendes sein durften. Es war uns eine große Ehre und Freude, den 1. Bundesliga Cup beim TSV Hessental auszurichten.
 

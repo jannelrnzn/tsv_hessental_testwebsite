@@ -376,7 +376,9 @@ also nur geprüfte Änderungen pushen. GitHub Pages ist seit 16.10.2026 abgescha
   `bilder-hauptversammlung.html`, `bilder-dorfpokal.html` (Alben 2024, 2023, 2019, 2018,
   2017, 2016 – ältere von der alten Seite übernommen),
   `bilder-vereinsleben.html` (Vatertag 2017–2023, Weihnachtsmarkt 2017/2018, Abschlussfete 2016/17,
-  Sportplatzputzete 2017; Hochzeitsfotos bewusst NICHT, Janne 16.10.2026), `bilder-fussball.html` (VfB-Fußballschule Wochenend-Camp Juli 2025 – Fotos von Dieter Erdmann, 17.10.2026; Hallenstadtmeisterschaft 18.01.2025
+  Sportplatzputzete 2017; Hochzeitsfotos bewusst NICHT, Janne 16.10.2026), `bilder-fussball.html` (1. U12-Bundesliga-Cup 12./13.12.2026 – 50 von 333 Fotos aus der picdrop-Galerie
+  „resis. galerie“, 1600 px, Nachweis „Fotos: resis. galerie“ (echter Name fehlt noch), Album `#u12-bundesliga-cup-2026`,
+  4 davon im Bericht `2026-12-15-erster-u12-bundesliga-cup`; VfB-Fußballschule Wochenend-Camp Juli 2025 – Fotos von Dieter Erdmann, 17.10.2026; Hallenstadtmeisterschaft 18.01.2025
   Senioren + Aktive, Bezirkspokal-Finale 2017/18, Trainingslager Oberstdorf 2018) – beide 16.10.2026
   von der alten Seite übernommen –,
   `bilder-vereinsheimbau.html`, `bilder-terrassenueberdachung.html` (Bau 2026, verlinkt aus der
