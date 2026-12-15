@@ -4,6 +4,8 @@ datum: 2026-12-15
 kategorie: mitteilung
 stichwort: erster-u12-bundesliga-cup
 bilder:
+  - datei: /assets/images/mitteilungen/2026-10-02-gasteltern-u12-bundesliga-cup.jpg
+    beschreibung: U12 Bundesliga Cup am 12./13. Dezember 2026 in der Schenkenseehalle Schwäbisch Hall
   - datei: /assets/images/bilder/fussball/u12-bundesliga-cup-2026/49.jpg
     beschreibung: 'Siegerehrung beim 1. U12-Bundesliga-Cup (Foto: resis. galerie)'
   - datei: /assets/images/bilder/fussball/u12-bundesliga-cup-2026/33.jpg
