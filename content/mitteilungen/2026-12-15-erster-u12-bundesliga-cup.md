@@ -2,7 +2,7 @@
 titel: '1. U12-Bundesliga-Cup beim TSV Hessental – ein voller Erfolg!'
 datum: 2026-12-15
 kategorie: mitteilung
-stichwort: bundesliga-cup
+stichwort: erster-u12-bundesliga-cup
 bilder:
   - datei: /assets/images/mitteilungen/2026-10-02-gasteltern-u12-bundesliga-cup.jpg
     beschreibung: U12 Bundesliga Cup am 12./13. Dezember 2026 in der Schenkenseehalle Schwäbisch Hall

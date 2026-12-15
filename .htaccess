@@ -8,6 +8,7 @@ AddType application/manifest+json .webmanifest
 
 # Umbenannte Seiten
 Redirect 301 /archiv-jubilaeumszeitschriften.html /archiv-vereinsjubilaeen.html
+Redirect 301 /mitteilungen/2026-12-15-bundesliga-cup.html /mitteilungen/2026-12-15-erster-u12-bundesliga-cup.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
